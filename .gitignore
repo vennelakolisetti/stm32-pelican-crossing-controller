@@ -1,0 +1,14 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.elf
+*.map
+*.launch
+
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.autosave
+*.asv
+simulink/pelican_simulation_result.png
